@@ -10,8 +10,8 @@ permissions:
   contents: read
 
 concurrency:
-  group: i18n-${{ github.ref }}
-  cancel-in-progress: true
+  group: i18n-${{ github.run_id }}-${{ github.run_attempt }}
+  cancel-in-progress: false
 
 jobs:
   translations:
